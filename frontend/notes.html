@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container notes-container">
+  <h2>Your Notes</h2>
+
+  <input id="title" placeholder="Title">
+  <textarea id="content" placeholder="Write note..."></textarea>
+
+  <button onclick="addNote()">Add Note</button>
+  <button onclick="loadNotes()">Load Notes</button>
+
+  <div id="notes"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
